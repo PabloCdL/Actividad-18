@@ -13,9 +13,6 @@ int contadoralumnos = 0;
 int contador1 = 0;  
 int contador2 = 0;
 
-
-
-
 do
 {
     Console.WriteLine("1. Resgitrar alumno");
